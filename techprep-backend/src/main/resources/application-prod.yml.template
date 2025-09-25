@@ -1,0 +1,30 @@
+server:
+  port: 8101
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://YOUR_SERVER_IP:3306/techprep?useSSL=false&serverTimezone=Asia/Shanghai
+    username: YOUR_DB_USERNAME
+    password: YOUR_DB_PASSWORD
+
+# Gemini API configuration
+gemini:
+  api:
+    key: YOUR_GEMINI_API_KEY
+
+mybatis-plus:
+  configuration:
+    log-impl: ''
+
+knife4j:
+  basic:
+    enable: true
+    username: YOUR_API_DOC_USERNAME
+    password: YOUR_API_DOC_PASSWORD
+
+techprep:
+  page:
+    default-size: 10
+    max-size: 20
+    admin-max-size: 200

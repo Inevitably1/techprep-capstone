@@ -1,0 +1,82 @@
+spring:
+  application:
+    name: techprep-backend
+
+
+  profiles:
+    active: dev
+
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+
+  session:
+    timeout: 2592000
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/techprep
+    username: YOUR_DB_USERNAME
+    password: YOUR_DB_PASSWORD
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+
+server:
+  address: 0.0.0.0
+  port: 8101
+  servlet:
+    context-path: /api
+    session:
+      cookie:
+        max-age: 2592000
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: false
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      logic-delete-field: isDelete
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+knife4j:
+  enable: true
+  openapi:
+    title: "API documentation"
+    version: 1.0
+    group:
+      default:
+        api-rule: package
+        api-rule-resources:
+          - com.yanhuan.techprep.controller
+
+# WeChat configuration (development mode)
+wx:
+  mp:
+    token: development-token
+    aesKey: development-aes-key-32-characters
+    appId: development-app-id
+    secret: development-secret
+    config-storage:
+      type: Memory
+  open:
+    appId: development-open-app-id
+    appSecret: development-open-app-secret
+
+# Object storage (development mode)
+cos:
+  client:
+    accessKey: development-access-key
+    secretKey: development-secret-key
+    region: ap-beijing
+    bucket: development-bucket
+
+# TechPrep business configuration
+techprep:
+  page:
+    default-size: 10
+    max-size: 20
+    admin-max-size: 200

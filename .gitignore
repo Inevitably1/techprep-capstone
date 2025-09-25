@@ -1,0 +1,62 @@
+# Claude Code configuration files
+CLAUDE.md
+.claude/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+*.log
+
+# Environment configuration files
+.env
+.env.local
+.env.production
+.env.development
+
+# Production configuration files with sensitive data
+**/application-prod.yml
+**/application-prod.properties
+
+# Backup files
+*.bak
+*.backup
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
+
+# SQL initialization files
+**/sql/init_data.sql
+
+# Java/Maven build artifacts
+target/
+.mvn/
+*.iml
+*.jar
+*.war
+*.class
+
+# Maven wrapper (optional - can be included or ignored)
+mvnw
+mvnw.cmd
+
+# Node.js/Frontend build artifacts
+node_modules/
+dist/
+build/
+.npm
+.yarn-integrity
+coverage/
